@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>News Desk</title><meta name="description" content="Local, world, markets and tech headlines from public RSS feeds">
+<title>News Desk</title><meta name="description" content="Local, world, markets, tech and work headlines from public RSS feeds">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="News Desk">
@@ -18,10 +18,10 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88
 .top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 h1{font-size:24px;font-weight:800;letter-spacing:-.4px}h1 span{color:var(--acc)}
 #upd{font-size:12.5px;color:var(--mut);text-align:right;white-space:nowrap}
-nav{display:flex;gap:4px;margin:10px 0 0}
-nav button{flex:1;font:inherit;font-size:15px;font-weight:700;padding:10px 0 11px;background:none;border:0;color:var(--mut);border-bottom:3px solid transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+nav{display:flex;gap:0;margin:10px 0 0}
+nav button{flex:1;min-width:0;font:inherit;font-size:13.5px;font-weight:700;padding:10px 1px 11px;letter-spacing:-.2px;background:none;border:0;color:var(--mut);border-bottom:3px solid transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
 nav button.on{color:var(--fg);border-bottom-color:var(--acc)}
-nav button small{font-weight:600;font-size:11.5px;opacity:.7;margin-left:3px}
+nav button small{font-weight:600;font-size:10px;opacity:.7;margin-left:1px}
 main{padding:12px 12px 0}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px 12px;margin-bottom:10px;color:inherit;text-decoration:none}
 .card:active{opacity:.7}
@@ -37,7 +37,7 @@ main{padding:12px 12px 0}
 footer{font-size:11.5px;color:var(--mut);text-align:center;padding:14px 20px}
 </style></head><body>
 <header><div class="wrap"><div class="top"><h1>News<span>Desk</span></h1><div id="upd">Loading…</div></div>
-<nav><button data-t="local">Local<small></small></button><button data-t="world">World<small></small></button><button data-t="markets">Markets<small></small></button><button data-t="tech">Tech<small></small></button></nav></div></header>
+<nav><button data-t="local">Local<small></small></button><button data-t="world">World<small></small></button><button data-t="markets">Markets<small></small></button><button data-t="tech">Tech<small></small></button><button data-t="work">Work<small></small></button></nav></div></header>
 <main class="wrap"><div class="off" id="off">Offline: showing the last saved headlines.</div><div id="list"><div class="empty">Loading headlines…</div></div></main>
 <footer class="wrap">Headlines and short excerpts from each outlet's public RSS feed. Tap a card to read the full story at the source.</footer>
 <script>
